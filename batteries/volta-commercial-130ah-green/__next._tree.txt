@@ -1,0 +1,9 @@
+:HL["/awan-battery-centre-site/_next/static/chunks/3l7n42h7lu79q.css","style"]
+:HL["/awan-battery-centre-site/_next/static/chunks/1njn260507hkb.css","style"]
+:HL["/awan-battery-centre-site/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/awan-battery-centre-site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/awan-battery-centre-site/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"volta-commercial-130ah-green","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"batteries","h":68,"c":"$Q2"}]]
+0:{"b":"84b5-enXbi6Pm1i7J1mVS","t":{"t":{"s":"","h":24,"c":"$Q1"}}}

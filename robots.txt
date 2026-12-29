@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://saadkhanawan.github.io/awan-battery-centre-site
+Sitemap: https://saadkhanawan.github.io/awan-battery-centre-site/sitemap.xml
